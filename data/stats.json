@@ -1,0 +1,171 @@
+{
+  "username": "Mahbub0001",
+  "name": "Mahbub Ul Alam Bhuiyan",
+  "location": "Narsingdi, Dhaka, Bangladesh",
+  "created_date": "Feb 2024",
+  "account_age": "2 yrs 10 mos",
+  "followers": 2,
+  "following": 1,
+  "all_public_repos": 46,
+  "own_public_repos": 44,
+  "total_stars": 40,
+  "total_forks": 0,
+  "all_time_default_commits": 909,
+  "total_contribs_1y": 756,
+  "commit_contribs_1y": 714,
+  "pr_contribs_1y": 4,
+  "issue_contribs_1y": 0,
+  "review_contribs_1y": 0,
+  "repo_contribs_1y": 38,
+  "restricted_contribs_1y": 0,
+  "active_days": 114,
+  "total_days": 371,
+  "cal_start": "2025-12-28",
+  "cal_end": "2027-01-02",
+  "monthly": [
+    [
+      "2026-02",
+      10
+    ],
+    [
+      "2026-03",
+      0
+    ],
+    [
+      "2026-04",
+      1
+    ],
+    [
+      "2026-05",
+      64
+    ],
+    [
+      "2026-06",
+      48
+    ],
+    [
+      "2026-07",
+      47
+    ],
+    [
+      "2026-08",
+      16
+    ],
+    [
+      "2026-09",
+      239
+    ],
+    [
+      "2026-10",
+      80
+    ],
+    [
+      "2026-11",
+      106
+    ],
+    [
+      "2026-12",
+      136
+    ],
+    [
+      "2027-01",
+      0
+    ]
+  ],
+  "longest_streak": 17,
+  "longest_start": "2026-09-13",
+  "longest_end": "2026-09-29",
+  "current_streak": 0,
+  "current_start": null,
+  "current_end": null,
+  "hour_counts": [
+    81,
+    52,
+    16,
+    0,
+    0,
+    0,
+    2,
+    1,
+    1,
+    6,
+    12,
+    18,
+    23,
+    26,
+    12,
+    22,
+    38,
+    46,
+    53,
+    72,
+    76,
+    60,
+    42,
+    75
+  ],
+  "sampled_commits": 734,
+  "windows": [
+    [
+      "Morning",
+      "06–12",
+      40,
+      "#7aa2f7"
+    ],
+    [
+      "Afternoon",
+      "12–18",
+      167,
+      "#7dcfff"
+    ],
+    [
+      "Evening",
+      "18–24",
+      378,
+      "#bb9af7"
+    ],
+    [
+      "Night",
+      "00–06",
+      149,
+      "#f7768e"
+    ]
+  ],
+  "peak_hour": 0,
+  "peak_window": "Evening",
+  "top_langs": [
+    {
+      "name": "Python",
+      "count": 12,
+      "color": "#3572A5"
+    },
+    {
+      "name": "JavaScript",
+      "count": 12,
+      "color": "#f1e05a"
+    },
+    {
+      "name": "TypeScript",
+      "count": 5,
+      "color": "#3178c6"
+    },
+    {
+      "name": "Jupyter Notebook",
+      "count": 5,
+      "color": "#DA5B0B"
+    },
+    {
+      "name": "HTML",
+      "count": 4,
+      "color": "#e34c26"
+    },
+    {
+      "name": "Other",
+      "count": 4,
+      "color": "#565f89"
+    }
+  ],
+  "total_lang_repos": 42,
+  "updated_at_iso": "2027-01-02T12:30:21+06:00",
+  "updated_label": "02 Jan 2027 · 12:30 UTC+6"
+}

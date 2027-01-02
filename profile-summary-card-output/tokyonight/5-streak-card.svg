@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="158" viewBox="0 0 1000 158" role="img" aria-label="GitHub Contribution Streak for Mahbub0001">
+  <title>GitHub Contribution Streak — Mahbub Ul Alam Bhuiyan</title>
+  <defs>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#e0af68"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b26"/>
+      <stop offset="100%" stop-color="#16161e"/>
+    </linearGradient>
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0af68"/>
+      <stop offset="100%" stop-color="#f7768e"/>
+    </linearGradient>
+  </defs>
+  <rect x="0.75" y="0.75" width="998.5" height="156.5" rx="10" fill="url(#cardBg)" stroke="#2f3549" stroke-width="1.2"/>
+  <rect x="1" y="1" width="998" height="3" rx="1.5" fill="url(#topAccent)"/>
+
+  <!-- Dividers -->
+  <line x1="333" y1="26" x2="333" y2="122" stroke="#2f3549" stroke-width="1.1"/>
+  <line x1="667" y1="26" x2="667" y2="122" stroke="#2f3549" stroke-width="1.1"/>
+
+  <!-- Column 1: Total Contributions (1 Year) -->
+  <text x="166" y="63" text-anchor="middle" fill="#7aa2f7" font-size="34" font-weight="800" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">756</text>
+  <text x="166" y="89" text-anchor="middle" fill="#c0caf5" font-size="13.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif">Total Contributions (1 yr)</text>
+  <text x="166" y="110" text-anchor="middle" fill="#565f89" font-size="10.8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">Dec 28, 2025 – Jan 02, 2027</text>
+
+  <!-- Column 2: Current Streak -->
+  <circle cx="500" cy="54" r="34" fill="none" stroke="#24283b" stroke-width="5"/>
+  <circle cx="500" cy="54" r="34" fill="none" stroke="url(#ringGrad)" stroke-width="5" stroke-dasharray="180 40" stroke-linecap="round" transform="rotate(-70 500 54)"/>
+  <!-- Flame mask + crisp flame icon -->
+  <circle cx="500" cy="20" r="10.5" fill="#1a1b26"/>
+  <path d="M 500 10.5 C 498 14.5 493.5 16.5 493.5 21 C 493.5 24.8 496.4 27.5 500 27.5 C 503.6 27.5 506.5 24.8 506.5 21 C 506.5 17.8 504.4 15.6 503.2 14.6 C 503.1 16.4 502.0 17.4 501.0 17.5 C 502.2 14.8 501.2 12.2 500 10.5 Z" fill="#e0af68"/>
+  <text x="500" y="64" text-anchor="middle" fill="#c0caf5" font-size="29" font-weight="800" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">0</text>
+  <text x="500" y="106" text-anchor="middle" fill="#e0af68" font-size="13.5" font-weight="700" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif">Current Streak</text>
+  <text x="500" y="123" text-anchor="middle" fill="#565f89" font-size="10.8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">No active streak today</text>
+
+  <!-- Column 3: Longest Streak -->
+  <text x="834" y="63" text-anchor="middle" fill="#bb9af7" font-size="34" font-weight="800" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">17</text>
+  <text x="834" y="89" text-anchor="middle" fill="#c0caf5" font-size="13.5" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif">Longest Streak (1 yr)</text>
+  <text x="834" y="110" text-anchor="middle" fill="#565f89" font-size="10.8" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">Sep 13 – Sep 29</text>
+
+  <!-- Footer -->
+  <line x1="22" y1="133" x2="978" y2="133" stroke="#2f3549" stroke-width="0.7" opacity="0.6"/>
+  <text x="24" y="148" fill="#565f89" font-size="9.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">Zero external API rate limits · Powered by GitHub Actions GraphQL</text>
+  <text x="976" y="148" text-anchor="end" fill="#565f89" font-size="9.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">Auto-updated every 6h · 02 Jan 2027 · 12:30 UTC+6</text>
+</svg>

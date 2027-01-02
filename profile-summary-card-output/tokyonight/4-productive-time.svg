@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="495" height="205" viewBox="0 0 495 205" role="img" aria-label="Productive Time (UTC+6)">
+  <title>Productive Time (UTC+6)</title>
+  <defs>
+    <linearGradient id="topAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7aa2f7"/>
+      <stop offset="50%" stop-color="#bb9af7"/>
+      <stop offset="100%" stop-color="#7dcfff"/>
+    </linearGradient>
+    <linearGradient id="areaFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bb9af7" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#bb9af7" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1a1b26"/>
+      <stop offset="100%" stop-color="#16161e"/>
+    </linearGradient>
+    
+  </defs>
+  <rect x="0.75" y="0.75" width="493.5" height="203.5" rx="10" fill="url(#cardBg)" stroke="#2f3549" stroke-width="1.2"/>
+  <rect x="1" y="1" width="493" height="3" rx="1.5" fill="url(#topAccent)"/>
+  <text x="20" y="30" fill="#7aa2f7" font-size="14.5" font-weight="700" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif">Productive Time (UTC+6)</text>
+  <text x="475" y="30" text-anchor="end" fill="#565f89" font-size="10.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">734 commits sampled</text>
+  <line x1="20" y1="41" x2="475" y2="41" stroke="#2f3549" stroke-width="1"/>
+  <text x="22" y="67" fill="#a9b1d6" font-size="11.2" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif">Morning</text>
+  <text x="90" y="67" fill="#565f89" font-size="9.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">(06–12)</text>
+  <rect x="152" y="58" width="240" height="11" rx="5.5" fill="#24283b"/>
+  <rect x="152" y="58" width="13.1" height="11" rx="5.5" fill="#7aa2f7"/>
+  <text x="402" y="67" fill="#c0caf5" font-size="10.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace"> 5.4% <tspan fill="#565f89">(40)</tspan></text>
+  <text x="22" y="91" fill="#a9b1d6" font-size="11.2" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif">Afternoon</text>
+  <text x="90" y="91" fill="#565f89" font-size="9.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">(12–18)</text>
+  <rect x="152" y="82" width="240" height="11" rx="5.5" fill="#24283b"/>
+  <rect x="152" y="82" width="54.6" height="11" rx="5.5" fill="#7dcfff"/>
+  <text x="402" y="91" fill="#c0caf5" font-size="10.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">22.8% <tspan fill="#565f89">(167)</tspan></text>
+  <text x="22" y="115" fill="#a9b1d6" font-size="11.2" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif">Evening</text>
+  <text x="90" y="115" fill="#565f89" font-size="9.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">(18–24)</text>
+  <rect x="152" y="106" width="240" height="11" rx="5.5" fill="#24283b"/>
+  <rect x="152" y="106" width="123.6" height="11" rx="5.5" fill="#bb9af7"/>
+  <text x="402" y="115" fill="#c0caf5" font-size="10.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">51.5% <tspan fill="#565f89">(378)</tspan></text>
+  <text x="22" y="139" fill="#a9b1d6" font-size="11.2" font-weight="600" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Ubuntu, Helvetica, Arial, sans-serif">Night</text>
+  <text x="90" y="139" fill="#565f89" font-size="9.5" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">(00–06)</text>
+  <rect x="152" y="130" width="240" height="11" rx="5.5" fill="#24283b"/>
+  <rect x="152" y="130" width="48.7" height="11" rx="5.5" fill="#f7768e"/>
+  <text x="402" y="139" fill="#c0caf5" font-size="10.2" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">20.3% <tspan fill="#565f89">(149)</tspan></text>
+  <rect x="23.5" y="152.0" width="15.8" height="22.0" rx="1.5" fill="#f7768e" opacity="1.0"/><rect x="42.3" y="159.9" width="15.8" height="14.1" rx="1.5" fill="#f7768e" opacity="0.78"/><rect x="61.1" y="169.7" width="15.8" height="4.3" rx="1.5" fill="#f7768e" opacity="0.78"/><rect x="79.9" y="172.5" width="15.8" height="1.5" rx="1.5" fill="#f7768e" opacity="0.22"/><rect x="98.7" y="172.5" width="15.8" height="1.5" rx="1.5" fill="#f7768e" opacity="0.22"/><rect x="117.5" y="172.5" width="15.8" height="1.5" rx="1.5" fill="#f7768e" opacity="0.22"/><rect x="136.2" y="172.5" width="15.8" height="1.5" rx="1.5" fill="#7aa2f7" opacity="0.78"/><rect x="155.0" y="172.5" width="15.8" height="1.5" rx="1.5" fill="#7aa2f7" opacity="0.78"/><rect x="173.8" y="172.5" width="15.8" height="1.5" rx="1.5" fill="#7aa2f7" opacity="0.78"/><rect x="192.6" y="172.4" width="15.8" height="1.6" rx="1.5" fill="#7aa2f7" opacity="0.78"/><rect x="211.4" y="170.7" width="15.8" height="3.3" rx="1.5" fill="#7aa2f7" opacity="0.78"/><rect x="230.2" y="169.1" width="15.8" height="4.9" rx="1.5" fill="#7aa2f7" opacity="0.78"/><rect x="249.0" y="167.8" width="15.8" height="6.2" rx="1.5" fill="#7dcfff" opacity="0.78"/><rect x="267.8" y="166.9" width="15.8" height="7.1" rx="1.5" fill="#7dcfff" opacity="0.78"/><rect x="286.6" y="170.7" width="15.8" height="3.3" rx="1.5" fill="#7dcfff" opacity="0.78"/><rect x="305.4" y="168.0" width="15.8" height="6.0" rx="1.5" fill="#7dcfff" opacity="0.78"/><rect x="324.2" y="163.7" width="15.8" height="10.3" rx="1.5" fill="#7dcfff" opacity="0.78"/><rect x="343.0" y="161.5" width="15.8" height="12.5" rx="1.5" fill="#7dcfff" opacity="0.78"/><rect x="361.8" y="159.6" width="15.8" height="14.4" rx="1.5" fill="#bb9af7" opacity="0.78"/><rect x="380.5" y="154.4" width="15.8" height="19.6" rx="1.5" fill="#bb9af7" opacity="0.78"/><rect x="399.3" y="153.4" width="15.8" height="20.6" rx="1.5" fill="#bb9af7" opacity="0.78"/><rect x="418.1" y="157.7" width="15.8" height="16.3" rx="1.5" fill="#bb9af7" opacity="0.78"/><rect x="436.9" y="162.6" width="15.8" height="11.4" rx="1.5" fill="#bb9af7" opacity="0.78"/><rect x="455.7" y="153.6" width="15.8" height="20.4" rx="1.5" fill="#bb9af7" opacity="0.78"/>
+  <line x1="20" y1="178" x2="475" y2="178" stroke="#2f3549" stroke-width="0.7" opacity="0.6"/>
+  <text x="22" y="193" fill="#9ece6a" font-size="9.0" font-weight="600" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">Peak: Evening · 00:00 UTC+6</text>
+  <text x="475" y="193" text-anchor="end" fill="#565f89" font-size="8.9" font-family="'JetBrains Mono', 'Fira Code', 'Cascadia Code', ui-monospace, SFMono-Regular, Menlo, monospace">Updated 02 Jan 2027 · 12:30 UTC+6</text>
+</svg>
